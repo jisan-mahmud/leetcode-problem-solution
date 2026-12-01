@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0981-time-based-key-value-store](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/0981-time-based-key-value-store) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1201-ugly-number-iii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1539-kth-missing-positive-number](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1539-kth-missing-positive-number) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/0070-climbing-stairs) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/0668-kth-smallest-number-in-multiplication-table) |
+| [1201-ugly-number-iii](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1510-stone-game-iv](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1510-stone-game-iv) |
 | [3360-stone-removal-game](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/3360-stone-removal-game) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1201-ugly-number-iii) |
 ## Backtracking
 |  |
 | ------- |
@@ -420,4 +423,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1510-stone-game-iv](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1510-stone-game-iv) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/jisan-mahmud/leetcode-problem-solution/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
