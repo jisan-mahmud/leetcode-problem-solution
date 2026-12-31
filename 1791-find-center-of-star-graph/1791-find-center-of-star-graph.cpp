@@ -1,25 +1,14 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_map<int, int> in_degree;
 
-        for(auto edge : edges){
-            int u = edge[0];
-            int v = edge[1];
-            in_degree[u]++;
-            in_degree[v]++;
+        int a = edges[0][0];
+        int b = edges[0][1];
+
+        if(a == edges[1][0] || a == edges[1][1]){
+            return a;
         }
 
-        int mx = 0;
-        int ans;
-
-        for(auto [key, value] : in_degree){
-            if(mx < value){
-                mx = value;
-                ans = key;
-            }
-        }
-
-        return ans;
+        return b;
     }
 };
